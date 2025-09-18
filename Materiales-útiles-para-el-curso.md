@@ -1,5 +1,3 @@
-Esta es la página wiki del curso. Acá va a haber una lista de materiales útiles que vamos a ir recopilando sobre diversos temas, que según nuestro criterio les pueden ayudar a transitar el curso de manera más amable
-
 # Programación
 
 ## Pasando de R a Python
